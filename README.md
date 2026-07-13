@@ -99,19 +99,19 @@ Campaign spend by channel, CTR, budget utilization, and product-promotion covera
 
 ## 📁 Repository Contents
 
-​```
-project_01.pbix          # Full Power BI file (data model + report)
-dataset.xlsx             # Source dataset used for the model
-screenshots/              # Page-by-page dashboard images
-  datamodel.png
-  page1_overview.png
-  page2_sales.png
-  page3_customers.png
-  page4_operations.png
-  page5_marketing.png
-README.md                 # This file
-​```             
-
+```text
+.
+├── project_01.pbix          # Full Power BI file (data model + report)
+├── dataset.xlsx             # Source dataset used for the model
+├── screenshots
+│   ├── datamodel.png
+│   ├── page1_overview.png
+│   ├── page2_sales.png
+│   ├── page3_customers.png
+│   ├── page4_operations.png
+│   └── page5_marketing.png
+└── README.md                # This file
+```
 
 ## 📌 Notes
 - This project uses a synthetic/practice dataset designed to simulate real-world data quality issues (duplicate records, inconsistent formats, mixed grains)
